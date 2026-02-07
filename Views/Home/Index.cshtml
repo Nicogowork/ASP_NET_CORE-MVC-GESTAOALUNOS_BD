@@ -1,0 +1,51 @@
+@{
+    ViewData["Title"] = "Home";
+}
+
+<div class="text-center py-5">
+    <div class="mb-4">
+        <i class="bi bi-mortarboard-fill display-1 text-primary"></i>
+    </div>
+    <h1 class="display-4 fw-bold text-primary">Gestao de Alunos</h1>
+    <p class="lead text-muted mt-3">Sistema de gestao de alunos com base de dados em memoria.</p>
+    <hr class="my-4 w-50 mx-auto" />
+    <p class="text-muted">Gerir alunos de forma simples e eficiente com operacoes CRUD completas.</p>
+    <div class="mt-4">
+        <a asp-controller="Alunos" asp-action="Index" class="btn btn-primary btn-lg me-2">
+            <i class="bi bi-people me-2"></i>Ver Alunos
+        </a>
+        <a asp-controller="Alunos" asp-action="Create" class="btn btn-outline-primary btn-lg">
+            <i class="bi bi-person-plus me-2"></i>Novo Aluno
+        </a>
+    </div>
+</div>
+
+<div class="row g-4 mt-2">
+    <div class="col-md-4">
+        <div class="card h-100 border-0 shadow-sm text-center">
+            <div class="card-body p-4">
+                <i class="bi bi-database-fill display-4 text-primary mb-3"></i>
+                <h5 class="card-title">Base de Dados em Memoria</h5>
+                <p class="card-text text-muted">Utilizacao de Entity Framework Core InMemory para armazenamento temporario de dados.</p>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-4">
+        <div class="card h-100 border-0 shadow-sm text-center">
+            <div class="card-body p-4">
+                <i class="bi bi-pencil-square display-4 text-success mb-3"></i>
+                <h5 class="card-title">CRUD Completo</h5>
+                <p class="card-text text-muted">Criar, listar, editar, visualizar e eliminar alunos com validacao de dados.</p>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-4">
+        <div class="card h-100 border-0 shadow-sm text-center">
+            <div class="card-body p-4">
+                <i class="bi bi-check-circle-fill display-4 text-warning mb-3"></i>
+                <h5 class="card-title">Validacoes</h5>
+                <p class="card-text text-muted">Validacao de nome, email e idade com mensagens de erro claras e intuitivas.</p>
+            </div>
+        </div>
+    </div>
+</div>

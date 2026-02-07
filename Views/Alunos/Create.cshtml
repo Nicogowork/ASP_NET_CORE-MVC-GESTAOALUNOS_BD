@@ -1,0 +1,53 @@
+@model GestaoAlunosBDMemoria.Models.Aluno
+
+@{
+    ViewData["Title"] = "Novo Aluno";
+}
+
+<div class="row justify-content-center">
+    <div class="col-lg-6">
+        <div class="card border-0 shadow-sm">
+            <div class="card-header bg-success text-white">
+                <h4 class="mb-0"><i class="bi bi-person-plus me-2"></i>Novo Aluno</h4>
+            </div>
+            <div class="card-body p-4">
+                <form asp-action="Create">
+                    <div asp-validation-summary="ModelOnly" class="alert alert-danger" role="alert"></div>
+                    <div class="mb-3">
+                        <label asp-for="Nome" class="form-label fw-semibold">
+                            <i class="bi bi-person me-1"></i>Nome Completo
+                        </label>
+                        <input asp-for="Nome" class="form-control" placeholder="Ex: Maria Silva" />
+                        <span asp-validation-for="Nome" class="text-danger small"></span>
+                    </div>
+                    <div class="mb-3">
+                        <label asp-for="Email" class="form-label fw-semibold">
+                            <i class="bi bi-envelope me-1"></i>Email
+                        </label>
+                        <input asp-for="Email" class="form-control" placeholder="Ex: maria@exemplo.com" />
+                        <span asp-validation-for="Email" class="text-danger small"></span>
+                    </div>
+                    <div class="mb-3">
+                        <label asp-for="Idade" class="form-label fw-semibold">
+                            <i class="bi bi-calendar me-1"></i>Idade
+                        </label>
+                        <input asp-for="Idade" class="form-control" placeholder="Ex: 20" />
+                        <span asp-validation-for="Idade" class="text-danger small"></span>
+                    </div>
+                    <div class="d-flex justify-content-between mt-4">
+                        <a asp-action="Index" class="btn btn-outline-secondary">
+                            <i class="bi bi-arrow-left me-1"></i>Voltar
+                        </a>
+                        <button type="submit" class="btn btn-success">
+                            <i class="bi bi-check-lg me-1"></i>Criar Aluno
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    @{await Html.RenderPartialAsync("_ValidationScriptsPartial");}
+}
